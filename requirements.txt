@@ -1,0 +1,7 @@
+openai>=1.0.0
+python-dotenv>=1.0.0
+supabase>=2.0.0
+langchain-text-splitters>=0.0.1
+redis>=5.0.0
+python-logging>=0.4.9
+typing-extensions>=4.7.0
