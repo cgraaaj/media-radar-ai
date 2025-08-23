@@ -13,7 +13,7 @@ def format_movie(data):
     mpaa = data.get('mpaaRating', 'NA')
     
     # Extract rating
-    rating = data.get('content', '').split('Rated ')[-1].split()[0] if 'Rated' in data.get('content', '') else 'N/A'
+    rating = data.get('content', '').split('Rated ')[-1].split()[0] if 'Rated' in data.get('content', '') else 0
     
     # Extract duration in minutes
     match = re.search(r'\((\d+)\s*min\)', data.get('content', ''))
